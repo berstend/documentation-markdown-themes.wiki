@@ -27,4 +27,6 @@ It's inspired by the customization from [transitive-bullshit](https://github.com
 
 ## Goal
 
+Since this is using the latest documentation.js it natively supports TypeScript as well.
+
 When I find the time I try to lobby for such a markdown theming support to be added to documentation.js :)
